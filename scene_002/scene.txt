@@ -1,0 +1,16 @@
+# Scene 2  [BEDROOM WALLS & GYMS]
+
+SUMMARY: “Walk into enough gyms, barbershops, and bedrooms and you keep seeing the same p
+
+IMAGE QUERIES:
+  - Scarface (1983) Scarface poster on dorm room wall
+  - Scarface (1983) Scarface poster in gym
+  - Scarface (1983) Tony Montana poster hanging bedroom
+
+CLIP QUERIES:
+  - Scarface (1983) Poster On Dorm scene
+  - Scarface (1983) Gym Walls scene
+  - Scarface (1983) poster dorm scene
+
+NARRATION / TEXT:
+“Walk into enough gyms, barbershops, and bedrooms and you keep seeing the same poster.”

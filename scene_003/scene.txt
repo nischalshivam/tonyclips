@@ -1,0 +1,16 @@
+# Scene 3  [THE COVETED IMAGE]
+
+SUMMARY: “A man in a white suit. A cigar. A gold pinky ring. Staring out like he swallowe
+
+IMAGE QUERIES:
+  - Scarface (1983) Tony Montana white suit cigar close up
+  - Scarface (1983) Scarface gold pinky ring still
+  - Scarface (1983) Al Pacino Scarface staring
+
+CLIP QUERIES:
+  - Scarface (1983) Close-Up Of Tony In White Suit scene
+  - Scarface (1983) close-up white scene
+  - Scarface (1983) suit poster scene
+
+NARRATION / TEXT:
+“A man in a white suit. A cigar. A gold pinky ring. Staring out like he swallowed the world whole.”

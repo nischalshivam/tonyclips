@@ -1,0 +1,16 @@
+# Scene 1  [THE POSTER EVERYWHERE]
+
+SUMMARY: “Tony Montana has been dead since 1983. He has never been more popular.”
+
+IMAGE QUERIES:
+  - Scarface (1983) Scarface 1983 official movie poster white suit
+  - Scarface (1983) Tony Montana Al Pacino cigar poster
+  - Scarface (1983) Scarface 1983 theatrical poster Wikipedia
+
+CLIP QUERIES:
+  - Scarface (1983) Iconic White-Suit Poster scene
+  - Scarface (1983) iconic white-suit scene
+  - Scarface (1983) poster montana scene
+
+NARRATION / TEXT:
+“Tony Montana has been dead since 1983. He has never been more popular.”

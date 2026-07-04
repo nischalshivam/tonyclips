@@ -1,0 +1,15 @@
+# Scene 7  [WARNING BECOMES DREAM]
+
+SUMMARY: “Scarface is a warning. And the warning became the dream.”
+
+IMAGE QUERIES:
+  - Scarface (1983) Scarface poster vs fountain death
+  - Scarface (1983) Tony Montana glamour and death split
+  - Scarface (1983) Scarface warning fantasy
+
+CLIP QUERIES:
+  - Scarface (1983) poster left scene
+  - Scarface (1983) dead fountain scene
+
+NARRATION / TEXT:
+“Scarface is a warning. And the warning became the dream.”
